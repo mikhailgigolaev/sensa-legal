@@ -1,0 +1,341 @@
+/* Sensa Legal · стили
+   Фирменные токены Sensa: фиолетовый #7C7196, текст #1C1C1E, фон gradient
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1C1C1E;
+  background: linear-gradient(180deg, #F8F8F6 0%, #F0EEEA 55%, #E6E2DC 100%);
+  min-height: 100vh;
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* === Шапка === */
+
+.site-header {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #1C1C1E;
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #9D92BC 0%, #7C7196 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.brand-name {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.nav a {
+  color: #6C6C70;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.nav a:hover {
+  color: #7C7196;
+}
+
+.nav a.active {
+  color: #1C1C1E;
+  font-weight: 500;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 4px;
+  background: rgba(0, 0, 0, 0.04);
+  padding: 3px;
+  border-radius: 8px;
+}
+
+.lang-switch a {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6C6C70;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.lang-switch a:hover {
+  color: #1C1C1E;
+}
+
+.lang-switch a.active {
+  background: white;
+  color: #1C1C1E;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* === Контейнер === */
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* === Главный контент === */
+
+.content {
+  background: white;
+  border-radius: 20px;
+  padding: 48px;
+  margin: 32px auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 32px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 28px 22px;
+    border-radius: 16px;
+    margin: 16px auto;
+  }
+}
+
+.content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.content .meta {
+  color: #8E8E93;
+  font-size: 13px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.content .meta div {
+  margin-bottom: 2px;
+}
+
+.content h2 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin-top: 40px;
+  margin-bottom: 14px;
+  color: #1C1C1E;
+}
+
+.content h2:first-of-type {
+  margin-top: 0;
+}
+
+.content h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 10px;
+  color: #2C2C2E;
+}
+
+.content p {
+  margin-bottom: 14px;
+  color: #2C2C2E;
+}
+
+.content ul,
+.content ol {
+  margin: 8px 0 16px 0;
+  padding-left: 24px;
+}
+
+.content li {
+  margin-bottom: 6px;
+  color: #2C2C2E;
+}
+
+.content strong {
+  color: #1C1C1E;
+  font-weight: 600;
+}
+
+.content a {
+  color: #7C7196;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(124, 113, 150, 0.3);
+  transition: border-color 0.15s ease;
+}
+
+.content a:hover {
+  border-bottom-color: #7C7196;
+}
+
+.content hr {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  margin: 32px 0;
+}
+
+.content em {
+  color: #6C6C70;
+  font-style: italic;
+}
+
+/* Подвал */
+
+.site-footer {
+  text-align: center;
+  padding: 32px 24px 48px;
+  color: #8E8E93;
+  font-size: 13px;
+}
+
+.site-footer a {
+  color: #7C7196;
+  text-decoration: none;
+}
+
+/* Главная страница: карточки */
+
+.intro {
+  text-align: center;
+  padding: 48px 0 32px;
+}
+
+.intro h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.intro p {
+  color: #6C6C70;
+  font-size: 17px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 32px auto;
+  max-width: 640px;
+}
+
+@media (max-width: 600px) {
+  .docs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.doc-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-decoration: none;
+  color: #1C1C1E;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 32px rgba(0, 0, 0, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  display: block;
+}
+
+.doc-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06), 0 12px 40px rgba(0, 0, 0, 0.06);
+}
+
+.doc-card .icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(124, 113, 150, 0.12);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7C7196;
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+
+.doc-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.doc-card p {
+  font-size: 14px;
+  color: #6C6C70;
+  margin: 0;
+}
+
+.lang-badges {
+  display: inline-flex;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.lang-badge {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: rgba(124, 113, 150, 0.12);
+  color: #5C547A;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
