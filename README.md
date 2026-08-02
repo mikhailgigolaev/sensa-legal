@@ -10,7 +10,7 @@ This repository hosts the public legal documents for [Sensa](https://github.com/
 ## Hosting
 
 These documents are hosted via GitHub Pages from this repository.
-Live URL: https://2koba.github.io/sensa-legal/
+Live URL: https://mikhailgigolaev.github.io/sensa-legal/
 
 ## Contact
 
