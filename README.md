@@ -1,11 +1,11 @@
 # Sensa Legal Documents
 
-This repository hosts the public legal documents for [Sensa](https://github.com/2koba/sensa-legal) — a mobile application for self-reflection and emotional awareness.
+This repository hosts the public legal documents for [Sensa](https://github.com/mikhailgigolaev/sensa-legal) — a mobile application for self-reflection and emotional awareness.
 
 ## Documents
 
-- **Privacy Policy** — [Russian](https://2koba.github.io/sensa-legal/privacy/ru.html) · [English](https://2koba.github.io/sensa-legal/privacy/en.html)
-- **Terms of Use** — [Russian](https://2koba.github.io/sensa-legal/terms/ru.html) · [English](https://2koba.github.io/sensa-legal/terms/en.html)
+- **Privacy Policy** — [Russian](https://mikhailgigolaev.github.io/sensa-legal/privacy/ru.html) · [English](https://mikhailgigolaev.github.io/sensa-legal/privacy/en.html)
+- **Terms of Use** — [Russian](https://mikhailgigolaev.github.io/sensa-legal/terms/ru.html) · [English](https://mikhailgigolaev.github.io/sensa-legal/terms/en.html)
 
 ## Hosting
 
