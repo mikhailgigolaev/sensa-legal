@@ -53,7 +53,7 @@
       <div class="meta">
 <div><strong>Effective Date:</strong> 4 August 2026</div>
 <div><strong>Last Updated:</strong> 4 August 2026</div>
-<div><strong>Version:</strong> 1.1</div>
+<div><strong>Version:</strong> 1.2</div>
       </div>
 <h2>1. Who We Are</h2>
 <p>Sensa is a mobile application for self-reflection and emotional awareness, developed by Mikhail Gigolaev (hereinafter "we", "us", "our"), an individual acting as an independent developer.</p>
@@ -79,41 +79,61 @@
 <li>Email (real or Apple's private relay email — at your discretion)</li>
 <li>Name (if you choose to share it)</li>
 </ul>
+<p><strong>When signing in with Google:</strong></p>
+<ul>
+<li>Google account identifier</li>
+<li>Account email address</li>
+<li>Name and profile picture link, if present in the account</li>
+</ul>
 <p><strong>While using the application:</strong></p>
 <ul>
 <li>Journal entries (free-form text, notes, thoughts)</li>
 <li>Mood data (selected intensity, emotions, life areas)</li>
 <li>Coping cards (categories created by you: Thoughts, Situations, Self-support, Values)</li>
 <li>Completed practice sessions (breathing, mindfulness — completion record, duration, selected parameters)</li>
-<li>Application settings (theme, entry templates, section visibility)</li>
+<li>Photos attached to entries — these remain on your device, see section 5</li>
+<li>Entry location, if you attach one — see section 2.5</li>
+<li>Profile picture (avatar) — this remains on your device, see section 5</li>
+<li>Application settings (theme, interface language, entry templates, section visibility, reminders)</li>
 </ul>
 <h3>2.2 Anonymous Mode</h3>
 <p>If you use Sensa without registration (anonymous mode), we create an anonymous technical identifier for you in Firebase. Your data is stored on this device and in our database under this anonymous identifier, but without any link to an email address or your identity.</p>
-<h3>2.3 Technical Data (Crashlytics)</h3>
-<p>To detect and fix errors in the application, we use <strong>Google Firebase Crashlytics</strong>. This service automatically collects crash data:</p>
-<ul>
-<li>Device model, iOS version</li>
-<li>Error stack trace and technical context at the moment of the crash</li>
-<li>Anonymized device identifier</li>
-<li>IP address (used once to determine geolocation; not stored)</li>
-</ul>
-<p>Crashlytics <strong>does not access</strong> the content of your entries, emotions, passwords, or email.</p>
-<h3>2.4 What We Do NOT Collect</h3>
+<h3>2.3 Technical Data</h3>
+<p>The application <strong>collects no technical telemetry</strong>. Sensa contains no crash reporting, no performance monitoring, and no usage statistics.</p>
+<p>Only two Google Firebase services are used in the application: <strong>authentication</strong> and the <strong>Firestore database</strong>. Device model, system version, device identifier, IP address, and error stack traces are neither collected nor stored by us.</p>
+<p>One thing outside our control is worth noting: Apple collects anonymized statistics and crash reports on the App Store and TestFlight side and provides them to developers in aggregated form. This happens through the operating system and the app store, not through Sensa's code.</p>
+<h3>2.4 What We Do Not Collect</h3>
 <p>We intentionally do not use:</p>
 <ul>
 <li>Advertising trackers and identifiers</li>
-<li>Behavioral analytics (e.g., Firebase Analytics, Mixpanel)</li>
+<li>Behavioral analytics and usage statistics (Firebase Analytics, Mixpanel and similar)</li>
 <li>Social SDKs (Facebook, TikTok, Snapchat, etc.)</li>
-<li>Geolocation</li>
-<li>Microphone, camera, contacts, photos</li>
+<li>Microphone and audio recording</li>
+<li>Contacts, calendar, health data</li>
+<li>Background location tracking</li>
 <li>Tracking cookies</li>
 </ul>
+<p><strong>Voice input.</strong> The "Voice" button in the editor opens the system keyboard and explains how to use iOS dictation. The application <strong>does not record audio</strong>, does not access the microphone, and does not request access to it — Sensa holds no microphone permission at all. Dictation is handled entirely by the operating system.</p>
+<p><strong>Camera and photos.</strong> Access is requested only at the moment you add a photo to an entry or choose an avatar yourself. The application does not browse your photo library and has no access to it outside that action.</p>
 <p>We do not profile you, do not show advertising, and do not transfer your data to third parties for marketing purposes.</p>
+<h3>2.5 Entry Location</h3>
+<p>You can attach a location to an entry. This is always a deliberate action on your part — a location is never added automatically.</p>
+<p>There are two ways to do it, and they produce different data:</p>
+<ul>
+<li><strong>Choosing a place from search or from the "Nearby" list</strong> — the coordinates of the selected place are saved (a café, a park, a street), not your own</li>
+<li><strong>Tapping "Current location"</strong> — the coordinates of your device and their accuracy are saved</li>
+</ul>
+<p>In both cases the entry stores: the place name and its subtitle, latitude and longitude, the date and time it was added, and the method used — so that it is always clear whose coordinates these are. Accuracy is stored only for the current-location case.</p>
+<p>Coordinates are requested at <strong>reduced accuracy — roughly one hundred metres</strong>, not at full satellite-navigation precision.</p>
+<p>If you have previously granted location access, Sensa determines your position once when the place picker opens, in order to show a list of nearby places. If access has not been granted, no request is made and the system permission dialog is not shown.</p>
+<p>Sensa <strong>does not track your movements</strong>, does not access location in the background, and does not request persistent access — only access while the application is in use.</p>
+<p>An attached location can be removed from an entry at any time through the editor.</p>
 <hr>
 <h2>3. Why We Collect This Data</h2>
 <p><strong>Email and password / Apple ID</strong> — for authentication and account recovery.</p>
 <p><strong>Entry content</strong> — this is the core function of the application: your personal journal. We store this data so you can revisit your entries, track mood patterns over time, and reflect on yourself.</p>
-<p><strong>Technical data</strong> — to fix errors and improve application stability.</p>
+<p><strong>Photos and avatar</strong> — so that an entry can hold more than text, and your profile looks the way you want it to. These files remain on your device.</p>
+<p><strong>Entry location</strong> — so you can recall the circumstances in which an entry was written. Context often reveals the connection between a state and a situation.</p>
 <p>We do not use your data to:</p>
 <ul>
 <li>Build psychological profiles</li>
@@ -126,12 +146,30 @@
 <p>For users in the European Economic Area (EEA), the following legal bases for processing personal data under the GDPR apply:</p>
 <ul>
 <li><strong>Performance of a contract</strong> (Article 6(1)(b) GDPR) — processing your email, password, and entry content is necessary to provide the functionality of the application that you agreed to upon registration</li>
-<li><strong>Legitimate interest</strong> (Article 6(1)(f) GDPR) — processing technical Crashlytics data to ensure service stability and security</li>
-<li><strong>Consent</strong> (Article 6(1)(a) GDPR) — where applicable for specific features requiring explicit consent</li>
+<li><strong>Consent</strong> (Article 6(1)(a) GDPR) — for features requiring separate permission: camera and photo library access when adding a photo, location access when attaching a place. You grant each of these permissions separately and can withdraw them in your device settings</li>
 </ul>
+<p>We carry out no processing on the basis of <strong>legitimate interest</strong>: no telemetry is collected, there is no analytics, and no grounds for such processing arise.</p>
 <hr>
 <h2>5. Where and How Your Data Is Stored</h2>
-<p>All your data is stored on <strong>Google Firebase</strong> infrastructure, in the <strong>europe-west3 (Frankfurt, Germany)</strong> region. This is European Union territory, where the GDPR applies — one of the strictest data protection standards in the world.</p>
+<p>Sensa's data is split into two circuits, and the difference between them is substantial.</p>
+<h3>5.1 On the device only</h3>
+<p>This data <strong>never leaves your phone</strong>: it is not uploaded to the cloud, not synchronised between devices, and not accessible to us under any circumstances.</p>
+<ul>
+<li>Photos attached to entries</li>
+<li>Profile picture (avatar)</li>
+</ul>
+<p>The files are kept in the application's internal storage, which other applications cannot reach. Deleting Sensa from your device deletes them with it. Opening your journal on another device, you will see the entry text but not its photos.</p>
+<p>A dedicated barrier in the code enforces this: before anything is sent to the cloud, all local file paths are stripped from the entry data. The barrier is duplicated at two levels and covered by automated tests.</p>
+<h3>5.2 On the device and in the cloud</h3>
+<p>The application works offline: the local copy is primary, the cloud serves as synchronisation and backup. Synchronised data:</p>
+<ul>
+<li>Entry text, completed templates, mood, emotions, life areas</li>
+<li>Coping cards</li>
+<li>History of completed practices</li>
+<li>Settings, including interface language and reminders</li>
+<li>Entry location, if you attached one</li>
+</ul>
+<p>The cloud part is stored on <strong>Google Firebase</strong> infrastructure, in the <strong>europe-west3 (Frankfurt, Germany)</strong> region. This is European Union territory, where the GDPR applies — one of the strictest data protection standards in the world.</p>
 <p><strong>Protection:</strong></p>
 <ul>
 <li>Data transmission from device to server is protected by TLS 1.3 encryption</li>
@@ -143,8 +181,16 @@
 <hr>
 <h2>6. Sharing Data with Third Parties</h2>
 <p>We <strong>do not sell</strong> and <strong>do not share</strong> your personal data with third parties for commercial, marketing, or any other purposes.</p>
-<p>The only exception is our technical sub-processor:</p>
-<p><strong>Google LLC (Firebase)</strong> — cloud infrastructure for data storage, authentication, and crash reporting. Google acts as a data processor on our behalf and is not entitled to use your data for its own purposes. Terms: <a href="https://cloud.google.com/terms/data-processing-addendum">cloud.google.com/terms/data-processing-addendum</a>.</p>
+<p>Two companies provide technical services involved in the operation of the application.</p>
+<p><strong>Google LLC (Firebase)</strong> — cloud infrastructure for data storage and authentication. Google acts as a data processor on our behalf and is not entitled to use your data for its own purposes. Terms: <a href="https://cloud.google.com/terms/data-processing-addendum">cloud.google.com/terms/data-processing-addendum</a>. If you signed in with Google, Google also acts as your sign-in provider.</p>
+<p><strong>Apple Inc.</strong> — involved when you work with entry locations. Three cases:</p>
+<ul>
+<li><strong>Place search.</strong> Your search text and the approximate search area are sent to Apple's mapping service</li>
+<li><strong>Resolving a name from coordinates.</strong> When you tap "Current location", your device coordinates are sent to Apple's geocoder to obtain a readable place name</li>
+<li><strong>Map in entry view.</strong> Map tiles are loaded from Apple's servers</li>
+</ul>
+<p>We do not control how Apple handles these requests — they are governed by Apple's privacy policy. The content of your entries, your emotions, your mood, and your email are never sent to Apple. If you never attach a location to your entries, no requests to Apple's services occur at all.</p>
+<p>If you signed in with Apple, Apple also acts as your sign-in provider.</p>
 <p>We may disclose your data <strong>only</strong> in the following cases:</p>
 <ul>
 <li>Legal request from competent state authorities of Georgia or your country of residence</li>
@@ -153,13 +199,16 @@
 <p>In the event of such disclosure, we will do our best to notify you in advance, unless prohibited by law.</p>
 <hr>
 <h2>7. How Long We Store Your Data</h2>
-<p>Your data is stored <strong>for as long as your account exists</strong>. You may delete your account at any time from within the application — upon deletion:</p>
+<p>Your data is stored <strong>for as long as your account exists</strong>. You may delete it at any time from within the application.</p>
+<p><strong>When an account is deleted:</strong></p>
 <ul>
-<li>All your entries, coping cards, and settings are deleted from Firestore immediately</li>
-<li>Authentication data is deleted from Firebase Auth</li>
-<li>Technical Crashlytics data is automatically deleted after <strong>90 days</strong> per Google Firebase policy</li>
+<li>Local data is wiped from the device immediately — including photos attached to entries and your avatar</li>
+<li>Deleting the account triggers a server function that removes your entire section of the database, together with entries, coping cards, practice history, and settings</li>
 </ul>
+<p><strong>When a single entry is deleted</strong>, the photos attached to it are deleted as well.</p>
+<p><strong>When you sign out</strong>, local data — including photos and avatar — is also wiped from the device. The cloud copy is retained and returns on your next sign-in.</p>
 <p>Firebase backups may contain your data for up to <strong>30 days</strong> after deletion — this is a technical feature of Google's infrastructure. After this period, the data is fully deleted.</p>
+<p><strong>One separate case — moving from anonymous mode to an account.</strong> If you used Sensa without registration and then created an account, your entries are transferred into it. The previous anonymous technical identifier is not deleted automatically, and the database section linked to it may persist. It contains neither your email nor your name and is not connected to anything, but if you want it removed, write to us and we will delete it manually.</p>
 <hr>
 <h2>8. Your Rights</h2>
 <p>You have full control over your data. Under the GDPR and the Law of Georgia on Personal Data Protection, you have the right to:</p>
