@@ -1,11 +1,29 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sensa — Правовые документы</title>
-  <meta name="description" content="Политика конфиденциальности и Условия использования приложения Sensa">
+  <title>Sensa — Legal Documents</title>
+  <meta name="description" content="Privacy Policy and Terms of Use for the Sensa application">
   <meta name="theme-color" content="#7C7196">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sensa">
+  <meta property="og:title" content="Sensa — Legal Documents">
+  <meta property="og:description" content="Privacy Policy and Terms of Use for Sensa — an application for self-reflection and working with emotions.">
+  <meta property="og:url" content="https://mikhailgigolaev.github.io/sensa-legal/">
+  <meta property="og:image" content="https://mikhailgigolaev.github.io/sensa-legal/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="ka_GE">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="mask-icon" href="favicon.svg" color="#7C7196">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,12 +31,17 @@
 <header class="site-header">
   <div class="container">
     <a href="index.html" class="brand">
-      <div class="brand-icon">S</div>
-      <div class="brand-name">Sensa</div>
+      <img class="brand-sign" src="sign-light.svg" alt="" width="31" height="31">
+      <span class="brand-name">Sensa</span>
     </a>
     <nav class="nav">
-      <a href="privacy/ru.html">Политика конфиденциальности</a>
-      <a href="terms/ru.html">Условия использования</a>
+      <a href="privacy/en.html" data-doc="privacy" data-i18n="navPrivacy">Privacy Policy</a>
+      <a href="terms/en.html" data-doc="terms" data-i18n="navTerms">Terms of Use</a>
+      <div class="lang-switch">
+        <a href="#" data-lang="ka">KA</a>
+        <a href="#" data-lang="ru">RU</a>
+        <a href="#" data-lang="en" class="active">EN</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -26,29 +49,35 @@
 <main>
   <div class="container">
     <div class="intro">
-      <h1>Правовые документы</h1>
-      <p>Политика конфиденциальности и условия использования приложения Sensa — приложения для саморефлексии и работы с эмоциями.</p>
+      <h1 data-i18n="title">Legal Documents</h1>
+      <p data-i18n="intro">Privacy Policy and Terms of Use for Sensa — an application for self-reflection and working with emotions.</p>
     </div>
 
     <div class="docs-grid">
-      <a href="privacy/ru.html" class="doc-card">
-        <div class="icon">🔒</div>
-        <h3>Политика конфиденциальности</h3>
-        <p>Какие данные мы собираем, как храним и какие у вас есть права.</p>
-        <div class="lang-badges">
-          <span class="lang-badge">RU</span>
-          <span class="lang-badge">EN</span>
+      <a href="privacy/en.html" class="doc-card" data-doc="privacy">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z" />
+            <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+            <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+          </svg>
         </div>
+        <h3 data-i18n="privacyTitle">Privacy Policy</h3>
+        <p data-i18n="privacyText">What data we collect, how we store it, and what rights you have.</p>
       </a>
 
-      <a href="terms/ru.html" class="doc-card">
-        <div class="icon">📄</div>
-        <h3>Условия использования</h3>
-        <p>Правила использования приложения Sensa и ваши права как пользователя.</p>
-        <div class="lang-badges">
-          <span class="lang-badge">RU</span>
-          <span class="lang-badge">EN</span>
+      <a href="terms/en.html" class="doc-card" data-doc="terms">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+            <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+            <path d="M9 9l1 0" />
+            <path d="M9 13l6 0" />
+            <path d="M9 17l6 0" />
+          </svg>
         </div>
+        <h3 data-i18n="termsTitle">Terms of Use</h3>
+        <p data-i18n="termsText">Rules for using Sensa and your rights as a user.</p>
       </a>
     </div>
   </div>
@@ -60,6 +89,111 @@
     <a href="mailto:privacy.sensa@gigolaev.com">privacy.sensa@gigolaev.com</a>
   </div>
 </footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var STRINGS = {
+    en: {
+      docTitle: 'Sensa — Legal Documents',
+      docDesc: 'Privacy Policy and Terms of Use for the Sensa application',
+      navPrivacy: 'Privacy Policy',
+      navTerms: 'Terms of Use',
+      title: 'Legal Documents',
+      intro: 'Privacy Policy and Terms of Use for Sensa — an application for self-reflection and working with emotions.',
+      privacyTitle: 'Privacy Policy',
+      privacyText: 'What data we collect, how we store it, and what rights you have.',
+      termsTitle: 'Terms of Use',
+      termsText: 'Rules for using Sensa and your rights as a user.'
+    },
+    ru: {
+      docTitle: 'Sensa — Правовые документы',
+      docDesc: 'Политика конфиденциальности и Условия использования приложения Sensa',
+      navPrivacy: 'Политика конфиденциальности',
+      navTerms: 'Условия использования',
+      title: 'Правовые документы',
+      intro: 'Политика конфиденциальности и условия использования приложения Sensa — приложения для саморефлексии и работы с эмоциями.',
+      privacyTitle: 'Политика конфиденциальности',
+      privacyText: 'Какие данные мы собираем, как храним и какие у вас есть права.',
+      termsTitle: 'Условия использования',
+      termsText: 'Правила использования приложения Sensa и ваши права как пользователя.'
+    },
+    ka: {
+      docTitle: 'Sensa — სამართლებრივი დოკუმენტები',
+      docDesc: 'Sensa-ს კონფიდენციალურობის პოლიტიკა და გამოყენების პირობები',
+      navPrivacy: 'კონფიდენციალურობის პოლიტიკა',
+      navTerms: 'გამოყენების პირობები',
+      title: 'სამართლებრივი დოკუმენტები',
+      intro: 'Sensa-ს კონფიდენციალურობის პოლიტიკა და გამოყენების პირობები — აპლიკაცია თვითრეფლექსიისა და ემოციებთან მუშაობისთვის.',
+      privacyTitle: 'კონფიდენციალურობის პოლიტიკა',
+      privacyText: 'რომელ მონაცემებს ვაგროვებთ, როგორ ვინახავთ და რა უფლებები გაქვთ.',
+      termsTitle: 'გამოყენების პირობები',
+      termsText: 'Sensa-ს გამოყენების წესები და თქვენი, როგორც მომხმარებლის, უფლებები.'
+    }
+  };
+
+  var SUPPORTED = ['en', 'ru', 'ka'];
+  var STORAGE_KEY = 'sensa-legal-lang';
+
+  function detect() {
+    var saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+    if (saved && STRINGS[saved]) return saved;
+
+    var list = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var code = String(list[i]).toLowerCase().split('-')[0];
+      if (SUPPORTED.indexOf(code) !== -1) return code;
+    }
+    return 'en';
+  }
+
+  function apply(lang) {
+    if (!STRINGS[lang]) lang = 'en';
+    var t = STRINGS[lang];
+
+    document.documentElement.lang = lang;
+    document.title = t.docTitle;
+
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', t.docDesc);
+
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute('data-i18n');
+      if (t[key]) nodes[i].textContent = t[key];
+    }
+
+    var links = document.querySelectorAll('[data-doc]');
+    for (var j = 0; j < links.length; j++) {
+      links[j].setAttribute('href', links[j].getAttribute('data-doc') + '/' + lang + '.html');
+    }
+
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var k = 0; k < buttons.length; k++) {
+      buttons[k].className = buttons[k].getAttribute('data-lang') === lang ? 'active' : '';
+    }
+
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+  }
+
+  document.addEventListener('click', function (event) {
+    var node = event.target;
+    while (node && node !== document && !node.getAttribute) node = node.parentNode;
+    while (node && node !== document) {
+      if (node.getAttribute && node.getAttribute('data-lang')) {
+        event.preventDefault();
+        apply(node.getAttribute('data-lang'));
+        return;
+      }
+      node = node.parentNode;
+    }
+  });
+
+  apply(detect());
+})();
+</script>
 
 </body>
 </html>
