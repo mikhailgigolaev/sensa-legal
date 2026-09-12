@@ -52,8 +52,8 @@
       <h1>Sensa Privacy Policy</h1>
       <div class="meta">
 <div><strong>Effective Date:</strong> 4 August 2026</div>
-<div><strong>Last Updated:</strong> 4 August 2026</div>
-<div><strong>Version:</strong> 1.2</div>
+<div><strong>Last Updated:</strong> 12 September 2026</div>
+<div><strong>Version:</strong> 1.3</div>
       </div>
 <h2>1. Who We Are</h2>
 <p>Sensa is a mobile application for self-reflection and emotional awareness, developed by Mikhail Gigolaev (hereinafter "we", "us", "our"), an individual acting as an independent developer.</p>
@@ -77,7 +77,6 @@
 <ul>
 <li>Anonymized Apple ID identifier</li>
 <li>Email (real or Apple's private relay email — at your discretion)</li>
-<li>Name (if you choose to share it)</li>
 </ul>
 <p><strong>When signing in with Google:</strong></p>
 <ul>
@@ -90,17 +89,18 @@
 <li>Journal entries (free-form text, notes, thoughts)</li>
 <li>Mood data (selected intensity, emotions, life areas)</li>
 <li>Coping cards (categories created by you: Thoughts, Situations, Self-support, Values)</li>
-<li>Completed practice sessions (breathing, mindfulness — completion record, duration, selected parameters)</li>
+<li>Completed breathing sessions (technique, mode, start and completion time, duration, selected parameters)</li>
+<li>Day Card display history (card identifier, deck version, local date and time, reason for display)</li>
 <li>Photos attached to entries — these remain on your device, see section 5</li>
 <li>Entry location, if you attach one — see section 2.5</li>
 <li>Profile picture (avatar) — this remains on your device, see section 5</li>
-<li>Application settings (theme, interface language, entry templates, section visibility, reminders)</li>
+<li>Application settings (theme, interface language, entry templates, section visibility, reminder titles and times, and the Day Card reminder setting)</li>
 </ul>
 <h3>2.2 Anonymous Mode</h3>
 <p>If you use Sensa without registration (anonymous mode), we create an anonymous technical identifier for you in Firebase. Your data is stored on this device and in our database under this anonymous identifier, but without any link to an email address or your identity.</p>
 <h3>2.3 Technical Data</h3>
-<p>The application <strong>collects no technical telemetry</strong>. Sensa contains no crash reporting, no performance monitoring, and no usage statistics.</p>
-<p>Only two Google Firebase services are used in the application: <strong>authentication</strong> and the <strong>Firestore database</strong>. Device model, system version, device identifier, IP address, and error stack traces are neither collected nor stored by us.</p>
+<p>The application <strong>collects no first-party technical telemetry</strong>. Sensa contains no crash reporting, performance monitoring, behavioural analytics, or usage statistics.</p>
+<p>For sign-in and synchronisation, Sensa uses <strong>Firebase Authentication</strong> and <strong>Firestore</strong>. Firebase Authentication automatically processes user-agent strings and IP addresses to provide sign-in, protect accounts, and prevent abuse; logged IP addresses are retained for a few weeks. When you sign in with Google, Google Sign-In also processes a user identifier and may use the IP address to estimate the device's general region for fraud prevention. Sensa does not use this technical data for advertising, tracking, behavioural analytics, or psychological profiling.</p>
 <p>One thing outside our control is worth noting: Apple collects anonymized statistics and crash reports on the App Store and TestFlight side and provides them to developers in aggregated form. This happens through the operating system and the app store, not through Sensa's code.</p>
 <h3>2.4 What We Do Not Collect</h3>
 <p>We intentionally do not use:</p>
@@ -109,10 +109,11 @@
 <li>Behavioral analytics and usage statistics (Firebase Analytics, Mixpanel and similar)</li>
 <li>Social SDKs (Facebook, TikTok, Snapchat, etc.)</li>
 <li>Microphone and audio recording</li>
-<li>Contacts, calendar, health data</li>
+<li>Contacts, calendar, medical records, diagnoses, treatment information, and Apple Health/HealthKit data</li>
 <li>Background location tracking</li>
 <li>Tracking cookies</li>
 </ul>
+<p><strong>Mood and emotions.</strong> Sensa stores only the mood, emotions, and life areas that you enter into the journal yourself. For app-store privacy disclosure purposes, this information may fall within the “Health” category. Sensa does not access Apple Health/HealthKit, obtain medical records, diagnose conditions, or prescribe treatment.</p>
 <p><strong>Voice input.</strong> The "Voice" button in the editor opens the system keyboard and explains how to use iOS dictation. The application <strong>does not record audio</strong>, does not access the microphone, and does not request access to it — Sensa holds no microphone permission at all. Dictation is handled entirely by the operating system.</p>
 <p><strong>Camera and photos.</strong> Access is requested only at the moment you add a photo to an entry or choose an avatar yourself. The application does not browse your photo library and has no access to it outside that action.</p>
 <p>We do not profile you, do not show advertising, and do not transfer your data to third parties for marketing purposes.</p>
@@ -124,21 +125,22 @@
 <li><strong>Tapping "Current location"</strong> — the coordinates of your device and their accuracy are saved</li>
 </ul>
 <p>In both cases the entry stores: the place name and its subtitle, latitude and longitude, the date and time it was added, and the method used — so that it is always clear whose coordinates these are. Accuracy is stored only for the current-location case.</p>
-<p>Coordinates are requested at <strong>reduced accuracy — roughly one hundred metres</strong>, not at full satellite-navigation precision.</p>
+<p>When you choose <strong>Current location</strong>, Sensa requests it at reduced accuracy — approximately one hundred metres. A place selected from search or the “Nearby” list contains the coordinates of that place and may be more precise. In both cases, latitude and longitude are stored in the entry as full numeric values; for this reason, an attached place is disclosed as precise location in App Store privacy information.</p>
 <p>If you have previously granted location access, Sensa determines your position once when the place picker opens, in order to show a list of nearby places. If access has not been granted, no request is made and the system permission dialog is not shown.</p>
 <p>Sensa <strong>does not track your movements</strong>, does not access location in the background, and does not request persistent access — only access while the application is in use.</p>
 <p>An attached location can be removed from an entry at any time through the editor.</p>
 <hr>
 <h2>3. Why We Collect This Data</h2>
-<p><strong>Email and password / Apple ID</strong> — for authentication and account recovery.</p>
+<p><strong>Email and password / Apple ID / Google account</strong> — for authentication and account recovery.</p>
 <p><strong>Entry content</strong> — this is the core function of the application: your personal journal. We store this data so you can revisit your entries, track mood patterns over time, and reflect on yourself.</p>
 <p><strong>Photos and avatar</strong> — so that an entry can hold more than text, and your profile looks the way you want it to. These files remain on your device.</p>
 <p><strong>Entry location</strong> — so you can recall the circumstances in which an entry was written. Context often reveals the connection between a state and a situation.</p>
+<p><strong>Breathing-session and Day Card display history</strong> — to preserve your completed breathing-practice history, maintain the Card display sequence, and avoid repeating the same card under the deck's current rules.</p>
 <p>We do not use your data to:</p>
 <ul>
 <li>Build psychological profiles</li>
 <li>Analyze your emotional state</li>
-<li>Share with anyone (including researchers, advertisers, insurance companies)</li>
+<li>Disclose it for independent use by third parties (including researchers, advertisers, or insurance companies)</li>
 <li>Train artificial intelligence models</li>
 </ul>
 <hr>
@@ -147,8 +149,9 @@
 <ul>
 <li><strong>Performance of a contract</strong> (Article 6(1)(b) GDPR) — processing your email, password, and entry content is necessary to provide the functionality of the application that you agreed to upon registration</li>
 <li><strong>Consent</strong> (Article 6(1)(a) GDPR) — for features requiring separate permission: camera and photo library access when adding a photo, location access when attaching a place. You grant each of these permissions separately and can withdraw them in your device settings</li>
+<li><strong>Legitimate interests</strong> (Article 6(1)(f) GDPR) — protecting sign-in, accounts, and services against fraud, abuse, and unauthorised access, including limited processing of IP addresses and user-agent strings by authentication providers</li>
 </ul>
-<p>We carry out no processing on the basis of <strong>legitimate interest</strong>: no telemetry is collected, there is no analytics, and no grounds for such processing arise.</p>
+<p>Legitimate interests are not used for advertising, behavioural analytics, or profiling.</p>
 <hr>
 <h2>5. Where and How Your Data Is Stored</h2>
 <p>Sensa's data is split into two circuits, and the difference between them is substantial.</p>
@@ -165,24 +168,25 @@
 <ul>
 <li>Entry text, completed templates, mood, emotions, life areas</li>
 <li>Coping cards</li>
-<li>History of completed practices</li>
-<li>Settings, including interface language and reminders</li>
+<li>History of completed breathing sessions</li>
+<li>Day Card display history</li>
+<li>Settings, including interface language, reminder titles and times, and the Day Card reminder setting</li>
 <li>Entry location, if you attached one</li>
 </ul>
-<p>The cloud part is stored on <strong>Google Firebase</strong> infrastructure, in the <strong>europe-west3 (Frankfurt, Germany)</strong> region. This is European Union territory, where the GDPR applies — one of the strictest data protection standards in the world.</p>
+<p>Synchronised entries, settings, and other Firestore data are stored on <strong>Google Firebase</strong> infrastructure in the <strong>europe-west3 (Frankfurt, Germany)</strong> region. Firebase Authentication is operated from data centres in the United States and processes the data required for sign-in and account management there. Google's transfer and processing of data are governed by the applicable Google Cloud data processing terms.</p>
 <p><strong>Protection:</strong></p>
 <ul>
 <li>Data transmission from device to server is protected by TLS 1.3 encryption</li>
 <li>Data at rest on Google's servers is encrypted (encryption at rest)</li>
-<li>Database access is controlled by Firestore security rules: <strong>each user can access only their own data</strong></li>
-<li>No one, including us, can access your entries without your authorization</li>
+<li>Client access to the database is controlled by Firestore security rules: <strong>each application user can access only their own data</strong></li>
+<li>Administrative and technical access is limited to what is necessary for operations, security, support, and compliance with legal obligations</li>
 </ul>
 <p>Technical processor: <strong>Google LLC</strong>, acting under a Data Processing Agreement with Firebase. Details: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 <hr>
 <h2>6. Sharing Data with Third Parties</h2>
-<p>We <strong>do not sell</strong> and <strong>do not share</strong> your personal data with third parties for commercial, marketing, or any other purposes.</p>
-<p>Two companies provide technical services involved in the operation of the application.</p>
-<p><strong>Google LLC (Firebase)</strong> — cloud infrastructure for data storage and authentication. Google acts as a data processor on our behalf and is not entitled to use your data for its own purposes. Terms: <a href="https://cloud.google.com/terms/data-processing-addendum">cloud.google.com/terms/data-processing-addendum</a>. If you signed in with Google, Google also acts as your sign-in provider.</p>
+<p>We <strong>do not sell</strong> personal data or disclose it for advertising or marketing. Data is processed only by the technical providers listed below or disclosed where expressly required by law.</p>
+<p>Technical services from two companies are involved in the operation of the application.</p>
+<p><strong>Google LLC (Firebase)</strong> — cloud infrastructure for data storage and authentication. For Firebase services, Google acts as a data processor on our behalf. Terms: <a href="https://cloud.google.com/terms/data-processing-addendum">cloud.google.com/terms/data-processing-addendum</a>. Firebase Authentication processes IP addresses and user-agent strings to secure sign-in and prevent abuse. If you sign in with Google, Google also acts as the sign-in provider: Google Sign-In processes a user identifier and may use the IP address to estimate the device's general region for fraud prevention. Details: <a href="https://developers.google.com/identity/sign-in/ios/app-privacy">developers.google.com/identity/sign-in/ios/app-privacy</a>.</p>
 <p><strong>Apple Inc.</strong> — involved when you work with entry locations. Three cases:</p>
 <ul>
 <li><strong>Place search.</strong> Your search text and the approximate search area are sent to Apple's mapping service</li>
@@ -203,11 +207,11 @@
 <p><strong>When an account is deleted:</strong></p>
 <ul>
 <li>Local data is wiped from the device immediately — including photos attached to entries and your avatar</li>
-<li>Deleting the account triggers a server function that removes your entire section of the database, together with entries, coping cards, practice history, and settings</li>
+<li>Deleting the account triggers a server function that removes your entire section of the database, together with entries, coping cards, breathing-session history, Day Card display history, and settings</li>
 </ul>
 <p><strong>When a single entry is deleted</strong>, the photos attached to it are deleted as well.</p>
 <p><strong>When you sign out</strong>, local data — including photos and avatar — is also wiped from the device. The cloud copy is retained and returns on your next sign-in.</p>
-<p>Firebase backups may contain your data for up to <strong>30 days</strong> after deletion — this is a technical feature of Google's infrastructure. After this period, the data is fully deleted.</p>
+<p>After deletion is initiated, Google removes the relevant data from live and backup systems within a reasonable period and no later than <strong>180 days</strong>, unless a longer retention period is required by law. Firebase Authentication IP-address logs are generally retained for a few weeks.</p>
 <p><strong>One separate case — moving from anonymous mode to an account.</strong> If you used Sensa without registration and then created an account, your entries are transferred into it. The previous anonymous technical identifier is not deleted automatically, and the database section linked to it may persist. It contains neither your email nor your name and is not connected to anything, but if you want it removed, write to us and we will delete it manually.</p>
 <hr>
 <h2>8. Your Rights</h2>
@@ -238,11 +242,11 @@
 <li>Encryption in transit (TLS 1.3)</li>
 <li>Encryption at rest (Google Firebase encryption at rest)</li>
 <li>Two-factor authentication for the developer</li>
-<li>Firestore security rules restricting access exclusively to the data owner</li>
+<li>Firestore security rules restricting client access to the authenticated data owner</li>
 <li>Minimization of data collected</li>
 <li>Regular updates of dependencies and security patches</li>
 </ul>
-<p>Despite all measures, no system is absolutely secure. In the event of a security incident that may affect your data, we will notify you within <strong>72 hours</strong> of detection — as required by GDPR.</p>
+<p>Despite all measures, no system is absolutely secure. If a security incident occurs, we will assess the risk and notify the supervisory authority and/or affected users where and within the time limits required by applicable law, including the GDPR.</p>
 <hr>
 <h2>11. Sensa Is Not a Medical Product</h2>
 <p>Sensa is a tool for self-reflection and emotional self-regulation. <strong>Sensa is not a medical device, does not diagnose, does not prescribe treatment, and does not replace psychotherapy, medical, or psychiatric care.</strong></p>
